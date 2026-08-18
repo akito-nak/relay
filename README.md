@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/akito-nak-relay-badge.png)](https://mseep.ai/app/akito-nak-relay)
+
 # ⚡ Relay
 
 A chat-driven AI workspace assistant built on the **Model Context Protocol (MCP)** — the open standard that connects AI language models to real-world tools and data sources. Relay integrates with Jira, Slack, and GitHub through natural language, with a streaming chat UI and full tool call visualization.
